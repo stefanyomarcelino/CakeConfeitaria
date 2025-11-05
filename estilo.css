@@ -1,0 +1,159 @@
+*{ /*Reset das configuraçoes da pagina*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(255, 245, 247);
+    
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+}
+
+.logo{
+    width: 400px
+}
+
+.logo img {
+    max-width: 180px;
+    height: auto;
+    display: block;
+}
+
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.menu a:hover,
+a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: rgb(248, 108, 155);
+    text-decoration-thickness: 2px;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px 0 0 0;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+    padding-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.produtos {
+    display: inline-flex;
+    flex-flow: row;
+    justify-content: center;
+    padding: 10px 20px 40px 20px;
+}
+
+.catalogos {
+    display: inline-flex;
+    flex-flow: row;
+    justify-content: center;
+    padding: 10px 20px 40px 20px;
+}
+
+
+.box {
+    text-align: center;
+    align-items: center;
+    align-content: center;
+    background-color: rgb(255, 212, 226);
+    padding: 30px;
+    margin: 10px;
+    border-radius: 3%;
+    width: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0,1);
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    color: rgb(248, 108, 155);
+    text-align: center;
+    padding: 20px;
+    margin: 10px 0 0 0;
+}
+
+.box h2{
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+}
+
+.box img{
+    width: 148px;
+    padding: 20px 0;
+}
+
+.box p{
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+
+.box a{
+    text-decoration: solid;
+    background-color: rgb(255, 255, 255);
+    padding: 5px 15px;
+    color: rgb(255, 175, 219);
+    border-radius: 50px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .main{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.box{
+    width: 30%;
+    margin-bottom: 20px;
+}
+
+.menu{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color:rgb(248, 108, 155);
+    line-height: 1.6;
+}
+
+header{
+    padding: 16px;
+}
+
+nav a{
+    color: rgb(248, 108, 155);
+    text-decoration: solid;
+    margin-right: 10px;
+    padding: 4px 8px;
+}
+
